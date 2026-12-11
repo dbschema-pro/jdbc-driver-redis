@@ -1,6 +1,6 @@
 [versions]
 java = "25"
-wisecodersCommonGradle = "37.0.0"
+wisecodersCommonGradle = "38.0.0"
 wisecodersCommonLib = "82.0.0"
 
 
